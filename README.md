@@ -1,7 +1,9 @@
 # luci-color-patch plain
 
 OpenWrt feed package for the local LuCI Bootstrap accent color patch.
-This branch builds the **plain** variant.
+The `main` branch builds the **plain** variant. Until 2026-11-27 it was
+built from the `no-sysupgrade-restore` branch, which is gone, and `main`
+built the selfrestore variant, now on the `selfrestore` branch.
 
 The package is intended for setups with many OpenWrt installations: assign a
 different LuCI accent color to each router to make browser tabs and admin
@@ -16,8 +18,8 @@ setting. Install only one variant at a time.
 
 | Variant | Branch | Release asset | Sysupgrade behavior |
 | --- | --- | --- | --- |
-| `selfrestore` | `main` | `luci-color-patch-selfrestore-1.2.2-r7-openwrt-25.12-noarch.apk` | Preserves a cached APK and reinstalls itself on first boot after sysupgrade. |
-| `plain` | `no-sysupgrade-restore` | `luci-color-patch-plain-1.2.2-r7-openwrt-25.12-noarch.apk` | Does not preserve or reinstall itself; reinstall manually or include it in the image. |
+| `selfrestore` | `selfrestore` | `luci-color-patch-selfrestore-1.2.2-r7-openwrt-25.12-noarch.apk` | Preserves a cached APK and reinstalls itself on first boot after sysupgrade. |
+| `plain` | `main` | `luci-color-patch-plain-1.2.2-r7-openwrt-25.12-noarch.apk` | Does not preserve or reinstall itself; reinstall manually or include it in the image. |
 
 The package installs an idempotent runtime patcher and a `uci-defaults` hook,
 but no sysupgrade restore hooks. It replaces the LuCI Bootstrap accent dropdown
@@ -95,13 +97,13 @@ own image build.
 For GitHub-backed builds:
 
 ```sh
-src-git -b no-sysupgrade-restore lucicolor https://github.com/woffko/luci-color-theme-patch.git
+src-git lucicolor https://github.com/woffko/luci-color-theme-patch.git
 ```
 
 For local development:
 
 ```sh
-src-link lucicolor /home/w0w/luci-color-patch
+src-link lucicolor /path/to/luci-color-patch
 ```
 
 Then run:
