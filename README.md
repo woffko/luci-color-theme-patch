@@ -1,7 +1,8 @@
 # luci-color-patch selfrestore
 
 OpenWrt feed package for the local LuCI Bootstrap accent color patch.
-This branch builds the **selfrestore** variant.
+This branch, `selfrestore`, builds the **selfrestore** variant. Until
+2026-11-27 it was the `main` branch, which now builds the plain variant.
 
 The package is intended for setups with many OpenWrt installations: assign a
 different LuCI accent color to each router to make browser tabs and admin
@@ -16,8 +17,8 @@ setting. Install only one variant at a time.
 
 | Variant | Branch | Release asset | Sysupgrade behavior |
 | --- | --- | --- | --- |
-| `selfrestore` | `main` | `luci-color-patch-selfrestore-1.2.2-r7-openwrt-25.12-noarch.apk` | Preserves a cached APK and reinstalls itself on first boot after sysupgrade. |
-| `plain` | `no-sysupgrade-restore` | `luci-color-patch-plain-1.2.2-r7-openwrt-25.12-noarch.apk` | Does not preserve or reinstall itself; reinstall manually or include it in the image. |
+| `selfrestore` | `selfrestore` | `luci-color-patch-selfrestore-1.2.2-r7-openwrt-25.12-noarch.apk` | Preserves a cached APK and reinstalls itself on first boot after sysupgrade. |
+| `plain` | `main` | `luci-color-patch-plain-1.2.2-r7-openwrt-25.12-noarch.apk` | Does not preserve or reinstall itself; reinstall manually or include it in the image. |
 
 The package installs an idempotent runtime patcher, a `uci-defaults` hook, an
 init script and a preserved local APK cache. It replaces the LuCI Bootstrap
@@ -116,13 +117,13 @@ APK cache and reinstalls the package on first boot after sysupgrade.
 For GitHub-backed builds:
 
 ```sh
-src-git -b main lucicolor https://github.com/woffko/luci-color-theme-patch.git
+src-git lucicolor https://github.com/woffko/luci-color-theme-patch.git;selfrestore
 ```
 
 For local development:
 
 ```sh
-src-link lucicolor /home/w0w/luci-color-patch
+src-link lucicolor /path/to/luci-color-patch
 ```
 
 Then run:
