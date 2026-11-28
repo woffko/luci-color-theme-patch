@@ -2,7 +2,7 @@ include $(TOPDIR)/rules.mk
 
 PKG_NAME:=luci-color-patch
 PKG_VERSION:=1.2.2
-PKG_RELEASE:=7
+PKG_RELEASE:=8
 
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
@@ -35,6 +35,8 @@ define Package/luci-color-patch/install
 	$(INSTALL_BIN) ./files/etc/uci-defaults/00-luci-color-patch-r7 $(1)/etc/uci-defaults/00-luci-color-patch-r7
 	$(INSTALL_DIR) $(1)/usr/share/luci-color-patch/r6
 	$(INSTALL_BIN) ./files/usr/libexec/luci-color-patch/apply $(1)/usr/share/luci-color-patch/r6/apply
+	$(INSTALL_DIR) $(1)/usr/lib/lua/luci/i18n
+	po2lmo $(CURDIR)/po/zh_Hans/colorpatch.po $(1)/usr/lib/lua/luci/i18n/colorpatch.zh-cn.lmo
 endef
 
 define Package/luci-color-patch/postinst
