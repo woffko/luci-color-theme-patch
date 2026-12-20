@@ -1,0 +1,162 @@
+# Simplified Chinese translations for luci-color-patch
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-color-patch\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 00:00+0000\n"
+"PO-Revision-Date: 2026-11-28 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Interface Color"
+msgstr "界面颜色"
+
+msgid "Amber"
+msgstr "琥珀色"
+
+msgid "Azure"
+msgstr "蔚蓝色"
+
+msgid "Black"
+msgstr "黑色"
+
+msgid "Blue"
+msgstr "蓝色"
+
+msgid "Brown"
+msgstr "棕色"
+
+msgid "Charcoal"
+msgstr "炭灰色"
+
+msgid "Cobalt"
+msgstr "钴蓝色"
+
+msgid "Coral"
+msgstr "珊瑚色"
+
+msgid "Cream"
+msgstr "米色"
+
+msgid "Crimson"
+msgstr "绯红色"
+
+msgid "Cyan"
+msgstr "青色"
+
+msgid "Emerald"
+msgstr "翠绿色"
+
+msgid "Forest"
+msgstr "森林绿"
+
+msgid "Fuchsia"
+msgstr "品红色"
+
+msgid "Gold"
+msgstr "金色"
+
+msgid "Gray"
+msgstr "灰色"
+
+msgid "Green"
+msgstr "绿色"
+
+msgid "Indigo"
+msgstr "靛蓝色"
+
+msgid "Lavender"
+msgstr "薰衣草色"
+
+msgid "Light Blue"
+msgstr "浅蓝色"
+
+msgid "Lime"
+msgstr "青柠色"
+
+msgid "Maroon"
+msgstr "栗色"
+
+msgid "Mauve"
+msgstr "淡紫色"
+
+msgid "Mint"
+msgstr "薄荷绿"
+
+msgid "Navy"
+msgstr "藏青色"
+
+msgid "Ocean"
+msgstr "海洋蓝"
+
+msgid "Olive"
+msgstr "橄榄绿"
+
+msgid "Orange"
+msgstr "橙色"
+
+msgid "Orchid"
+msgstr "兰花紫"
+
+msgid "Periwinkle"
+msgstr "长春花蓝"
+
+msgid "Petrol"
+msgstr "深青蓝"
+
+msgid "Pink"
+msgstr "粉色"
+
+msgid "Plum"
+msgstr "梅紫色"
+
+msgid "Purple"
+msgstr "紫色"
+
+msgid "Red"
+msgstr "红色"
+
+msgid "Rose"
+msgstr "玫瑰红"
+
+msgid "Sand"
+msgstr "沙色"
+
+msgid "Scarlet"
+msgstr "猩红色"
+
+msgid "Silver"
+msgstr "银色"
+
+msgid "Slate"
+msgstr "石板灰"
+
+msgid "Stone"
+msgstr "岩灰色"
+
+msgid "Tan"
+msgstr "棕褐色"
+
+msgid "Tangerine"
+msgstr "柑橘色"
+
+msgid "Teal"
+msgstr "青绿色"
+
+msgid "Violet"
+msgstr "紫罗兰色"
+
+msgid "White"
+msgstr "白色"
+
+msgid "Yellow"
+msgstr "黄色"
+
+msgid "Zinc"
+msgstr "锌灰色"
+
