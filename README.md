@@ -19,7 +19,7 @@ setting. Install only one variant at a time.
 | Variant | Branch | Release asset | Sysupgrade behavior |
 | --- | --- | --- | --- |
 | `selfrestore` | `selfrestore` | `luci-color-patch-selfrestore-1.2.2-r7-openwrt-25.12-noarch.apk` | Preserves a cached APK and reinstalls itself on first boot after sysupgrade. |
-| `plain` | `main` | `luci-color-patch-plain-1.2.2-r7-openwrt-25.12-noarch.apk` | Does not preserve or reinstall itself; reinstall manually or include it in the image. |
+| `plain` | `main` | `luci-color-patch-plain-1.2.2-r8-openwrt-25.12-noarch.apk` | Does not preserve or reinstall itself; reinstall manually or include it in the image. |
 
 The package installs an idempotent runtime patcher and a `uci-defaults` hook,
 but no sysupgrade restore hooks. It replaces the LuCI Bootstrap accent dropdown
@@ -37,6 +37,12 @@ Release `1.2.2-r5` made the JavaScript patch idempotent and repairable. Release
 legacy `99-*` hooks. It restores the current patcher from a path that old keep
 lists cannot overwrite, repairs LuCI, and removes stale selfrestore init,
 reinstall, keep-list and APK files when the image contains this plain variant.
+
+Release `1.2.2-r8` of the plain variant adds a Simplified Chinese (`zh_Hans`)
+translation of the palette color names and the `Interface Color` label,
+contributed in pull request #1. The catalog is compiled with `po2lmo` to
+`/usr/lib/lua/luci/i18n/colorpatch.zh-cn.lmo`, so LuCI shows the palette in
+Chinese when its language is set to Simplified Chinese.
 
 ## Supported Platforms
 
@@ -68,7 +74,7 @@ Install an unsigned local build with:
 
 ```sh
 apk add --allow-untrusted --force-overwrite --force-reinstall \
-  ./luci-color-patch-plain-1.2.2-r7-openwrt-25.12-noarch.apk
+  ./luci-color-patch-plain-1.2.2-r8-openwrt-25.12-noarch.apk
 ```
 
 The package post-install script applies the LuCI patch and restarts `uhttpd`.

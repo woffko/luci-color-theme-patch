@@ -7,6 +7,9 @@ PKG_RELEASE:=8
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILES:=LICENSE
 
+# po2lmo, used in Package/install to compile the translations
+PKG_BUILD_DEPENDS:=luci-base/host
+
 include $(INCLUDE_DIR)/package.mk
 
 define Package/luci-color-patch
